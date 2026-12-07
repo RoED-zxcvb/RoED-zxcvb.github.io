@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/idea.Greek/sw.js', { scope: '/idea.Greek/' })})}
